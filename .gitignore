@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+plan.json
+slack-delete-plan-*.json
+slack-delete-result-*.json
